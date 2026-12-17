@@ -1,5 +1,7 @@
 \# Text Summarizer (Gemini + Streamlit)
 
+
+
 !\[App screenshot](screenshot.png)
 
 
