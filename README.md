@@ -1,5 +1,7 @@
 \# Text Summarizer (Gemini + Streamlit)
 
+!\[App screenshot](screenshot.png)
+
 
 
 A simple web app that summarizes text using Google's Gemini API.
